@@ -60,7 +60,7 @@
     <!-- Row 2: Top Languages & Profile Details -->
     <tr>
       <td align="center" valign="middle" width="50%" style="width: 50%;">
-        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jbjaman&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" height="175" />
+        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jbjaman&layout=compact&theme=tokyonight&hide_border=true&hide=c++,php,blade" height="175" />
       </td>
       <td align="center" valign="middle" width="50%" style="width: 50%;">
         <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jbjaman&theme=tokyonight" height="175" />
